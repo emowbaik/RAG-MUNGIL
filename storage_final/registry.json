@@ -1,7 +1,7 @@
 {
   "01_rag_scraping": {
-    "last_updated": "2026-12-06T02:58:55.924822Z",
-    "total_records": 208
+    "last_updated": "2026-12-06T12:53:19.071205Z",
+    "total_records": 210
   },
   "hashes": [
     "c2bedf6e20ddb9da9ec58197ae816ed154b14a2423e6d8aa93d6807c56083f09",
@@ -543,24 +543,30 @@
     "fc1ac28260ba04d15e144213c3aa8ea547f8bfdb9fb90b85f36d2e0933b11024",
     "62724295901b9e0751584ab699dd8088c38714a6578ed295efced6921c6e51c8",
     "fb1ad4d7d4cf16f7446d914d3d2104cb7a04670ae84aba0ca1aaaeeb4fb6f85e",
-    "8eb3478537848b82c579df8ca872d28af2b84c1fe83eac9384b1d888ab91c9b9"
+    "8eb3478537848b82c579df8ca872d28af2b84c1fe83eac9384b1d888ab91c9b9",
+    "3136ae79a46d477b4ebeba1b7d7747c94eec6d0cbcadeef137babbea53637027",
+    "98d6cb357cb92dc462356ef916240d4b183feec2a97e253a869ba7c6ebdf42d4",
+    "6833faa8fbc020bf0868f2806f2bdd8dc62c2ac5d7dae7cb5082a085fc9a3d9b",
+    "66e86a92306b19906f4854b227e870981de871e06c5c6a6acfcbb71b18ff78c0",
+    "9a88dc9a55b3a789959f57bc6101639f0dc76f54a5d65a71f479582398123022",
+    "6f8007e863cbc5c8e1c38dc80d3303bdff53f901df11e04ddce7549363f2a20a"
   ],
-  "total_records": 563,
-  "last_sync": "2026-12-06T02:58:56.149722Z",
+  "total_records": 569,
+  "last_sync": "2026-12-06T12:53:19.358615Z",
   "03_ai_agent_security": {
-    "last_updated": "2026-12-06T02:58:56.035895Z",
-    "total_records": 78
+    "last_updated": "2026-12-06T12:53:19.222329Z",
+    "total_records": 80
   },
   "04_vulnerability_research": {
-    "last_updated": "2026-12-06T02:58:56.041589Z",
+    "last_updated": "2026-12-06T12:53:19.229925Z",
     "total_records": 9
   },
   "05_cloud_devsecops": {
-    "last_updated": "2026-12-06T02:58:56.148307Z",
-    "total_records": 153
+    "last_updated": "2026-12-06T12:53:19.355932Z",
+    "total_records": 155
   },
   "02_web3_smart_contract": {
-    "last_updated": "2026-12-06T02:58:55.987568Z",
+    "last_updated": "2026-12-06T12:53:19.148493Z",
     "total_records": 115
   }
 }
