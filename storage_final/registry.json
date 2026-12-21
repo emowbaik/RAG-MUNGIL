@@ -1,6 +1,6 @@
 {
   "01_rag_scraping": {
-    "last_updated": "2026-12-21T03:55:26.241414Z",
+    "last_updated": "2026-12-21T11:31:37.993864Z",
     "total_records": 232
   },
   "hashes": [
@@ -593,24 +593,25 @@
     "f00bb25cb7510478023e79adc7a7a0f7e3fd30c5bb79af6943d6b51244f0132a",
     "1bb5846f9a4b68298c89703cab8e9cbb353608b4cb7f41afe20791fafac8a889",
     "48875d70a6198e51a5f474dcdd6acf0651f2ad3738a7bceb7daae86ded5a1d50",
-    "187ea10ebea0f074a8d1f5ae829631a1e8076fa73651b7c6ee133fbc8aa72b57"
+    "187ea10ebea0f074a8d1f5ae829631a1e8076fa73651b7c6ee133fbc8aa72b57",
+    "95b1e913786e51f029514f7230f21824a55c46e4323c80cd4b3edcdedb73201f"
   ],
-  "total_records": 613,
-  "last_sync": "2026-12-21T03:55:26.422510Z",
+  "total_records": 614,
+  "last_sync": "2026-12-21T11:31:38.191362Z",
   "03_ai_agent_security": {
-    "last_updated": "2026-12-21T03:55:26.342224Z",
-    "total_records": 86
+    "last_updated": "2026-12-21T11:31:38.106681Z",
+    "total_records": 87
   },
   "04_vulnerability_research": {
-    "last_updated": "2026-12-21T03:55:26.347421Z",
+    "last_updated": "2026-12-21T11:31:38.112146Z",
     "total_records": 9
   },
   "05_cloud_devsecops": {
-    "last_updated": "2026-12-21T03:55:26.420759Z",
+    "last_updated": "2026-12-21T11:31:38.189556Z",
     "total_records": 171
   },
   "02_web3_smart_contract": {
-    "last_updated": "2026-12-21T03:55:26.296021Z",
+    "last_updated": "2026-12-21T11:31:38.048803Z",
     "total_records": 115
   }
 }
